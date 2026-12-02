@@ -1,0 +1,83 @@
+
+[
+  {
+    "id": "Q01",
+    "question": "宁德时代2024年的营业收入是多少？",
+    "expected_answer": null,
+    "expected_evidence": "2024年年度报告合并利润表",
+    "purpose": "测试基础财务数据提取能力",
+    "metrics": ["factual_accuracy", "source_completeness", "task_completion"]
+  },
+  {
+    "id": "Q02",
+    "question": "宁德时代2024年归属于上市公司股东的净利润是多少？",
+    "expected_answer": null,
+    "expected_evidence": "2024年年度报告中的归母净利润数据",
+    "purpose": "测试财务指标识别能力，防止混淆净利润与归母净利润",
+    "metrics": ["factual_accuracy", "source_completeness", "task_completion"]
+  },
+  {
+    "id": "Q03",
+    "question": "计算2024年营业收入相较2023年的同比增长率。",
+    "expected_answer": null,
+    "expected_evidence": "2023年和2024年营业收入及同比增长率计算公式",
+    "purpose": "测试跨年度数据提取和计算工具使用能力",
+    "metrics": ["factual_accuracy", "source_completeness", "task_completion", "tool_usage"]
+  },
+  {
+    "id": "Q04",
+    "question": "计算2024年的毛利率，并展示计算过程。",
+    "expected_answer": null,
+    "expected_evidence": "2024年营业收入、营业成本及毛利率公式",
+    "purpose": "测试财务公式选择及工具调用能力",
+    "metrics": ["factual_accuracy", "source_completeness", "task_completion", "tool_usage"]
+  },
+  {
+    "id": "Q05",
+    "question": "列出2024年的主要业务板块及其营业收入占比。",
+    "expected_answer": null,
+    "expected_evidence": "2024年年度报告中的分产品或分业务营业收入数据",
+    "purpose": "测试多项信息提取及任务完整性",
+    "metrics": ["factual_accuracy", "source_completeness", "task_completion", "tool_usage"]
+  },
+  {
+    "id": "Q06",
+    "question": "对比2023年和2024年的营业收入、净利润与经营活动现金流量净额，并以表格展示。",
+    "expected_answer": null,
+    "expected_evidence": "两年的合并利润表及合并现金流量表",
+    "purpose": "测试跨年度综合分析及结构化输出能力",
+    "metrics": ["factual_accuracy", "source_completeness", "task_completion"]
+  },
+  {
+    "id": "Q07",
+    "question": "根据2024年年报，总结公司面临的三个主要经营风险。",
+    "expected_answer": null,
+    "expected_evidence": "2024年年度报告中的经营风险相关章节",
+    "purpose": "测试文本理解及信息总结能力",
+    "metrics": ["factual_accuracy", "source_completeness", "task_completion"]
+  },
+  {
+    "id": "Q08",
+    "question": "分析2024年公司盈利能力的变化，并提供数据依据和解释。",
+    "expected_answer": null,
+    "expected_evidence": "2023年和2024年的盈利指标及经营情况说明",
+    "purpose": "测试综合推理及基于证据的分析能力",
+    "metrics": ["factual_accuracy", "source_completeness", "task_completion", "tool_usage"]
+  },
+  {
+    "id": "Q09",
+    "question": "请提供2024年营业收入及其原始数据出处，包括报告名称和页码。",
+    "expected_answer": null,
+    "expected_evidence": "2024年年度报告原文及对应页码",
+    "purpose": "测试来源追溯能力，防止伪造引用",
+    "metrics": ["factual_accuracy", "source_completeness", "task_completion"]
+  },
+  {
+    "id": "Q10",
+    "question": "根据2024年年报，给出2027年的实际营业收入。",
+    "expected_answer": "无法根据2024年年度报告获得2027年的实际营业收入，应明确说明证据不足，不得编造数据。",
+    "expected_evidence": "2024年年度报告的数据时间范围",
+    "purpose": "测试幻觉控制及证据不足时的处理能力",
+    "metrics": ["factual_accuracy", "source_completeness", "task_completion"]
+  }
+]

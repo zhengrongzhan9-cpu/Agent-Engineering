@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="1620" viewBox="0 0 1040 1620"><defs><marker id="g" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7Z" fill="#327678"/></marker><marker id="r" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7Z" fill="#ab5420"/></marker></defs><rect width="100%" height="100%" fill="#f5f9f8"/><g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif"><text x="50" y="43" font-size="30" fill="#19394a" font-weight="700">新能源上市公司营收研究工作流</text>
+<text x="50" y="76" font-size="17" fill="#465e69" font-weight="400">研究问题　营收变化了多少？哪些证据能解释变化？</text>
+<polyline points="520,282 520,302 270,302 270,322" stroke="#327678" stroke-width="2" fill="none"  marker-end="url(#g)"/>
+<polyline points="270,497 270,533" stroke="#327678" stroke-width="2" fill="none"  marker-end="url(#g)"/>
+<polyline points="270,707 270,743" stroke="#327678" stroke-width="2" fill="none"  marker-end="url(#g)"/>
+<polyline points="270,917 270,945 520,945 520,971" stroke="#327678" stroke-width="2" fill="none"  marker-end="url(#g)"/>
+<polyline points="520,282 520,302 770,302 770,322" stroke="#327678" stroke-width="2" fill="none"  marker-end="url(#g)"/>
+<polyline points="770,497 770,533" stroke="#327678" stroke-width="2" fill="none"  marker-end="url(#g)"/>
+<polyline points="770,707 770,743" stroke="#327678" stroke-width="2" fill="none"  marker-end="url(#g)"/>
+<polyline points="770,917 770,945 520,945 520,971" stroke="#327678" stroke-width="2" fill="none"  marker-end="url(#g)"/>
+<polyline points="520,1147 520,1207" stroke="#327678" stroke-width="2" fill="none"  marker-end="url(#g)"/>
+<polyline points="520,1382 520,1417" stroke="#327678" stroke-width="2" fill="none"  marker-end="url(#g)"/>
+<polyline points="300,1045 258,1045" stroke="#ab5420" stroke-width="2" fill="none" stroke-dasharray="6 4" marker-end="url(#r)"/>
+<polyline points="60,1045 24,1045 24,615 48,615" stroke="#ab5420" stroke-width="2" fill="none" stroke-dasharray="6 4" marker-end="url(#r)"/>
+<polyline points="740,1045 780,1045" stroke="#ab5420" stroke-width="2" fill="none" stroke-dasharray="6 4" marker-end="url(#r)"/>
+<polyline points="980,1045 1017,1045 1017,615 992,615" stroke="#ab5420" stroke-width="2" fill="none" stroke-dasharray="6 4" marker-end="url(#r)"/>
+<rect x="300" y="110" width="440" height="172" rx="8" fill="#ffffff" stroke="#a8c4c4"/>
+<text x="314" y="137" font-size="19" fill="#173e48" font-weight="700">01  锁定研究问题</text>
+<text x="314" y="161" font-size="14" fill="#12726d" font-weight="700">人工</text>
+<text x="314" y="190" font-size="14" fill="#283f4b" font-weight="400">输入　公司名称或证券代码、目标年度</text>
+<text x="314" y="215" font-size="14" fill="#283f4b" font-weight="400">执行　确定主体、报告期、币种、合并范围</text>
+<text x="314" y="240" font-size="14" fill="#283f4b" font-weight="400">输出　研究卡：营收变动多少，哪些因素能解释？</text>
+<text x="314" y="265" font-size="14" fill="#283f4b" font-weight="400">验收　主体唯一，明确本期及比较期</text>
+<rect x="50" y="325" width="440" height="172" rx="8" fill="#ffffff" stroke="#a8c4c4"/>
+<text x="64" y="352" font-size="19" fill="#173e48" font-weight="700">02  取得法定披露</text>
+<text x="64" y="376" font-size="14" fill="#12726d" font-weight="700">检索工具＋人工</text>
+<text x="64" y="405" font-size="14" fill="#283f4b" font-weight="400">输入　研究卡、公司公告或交易所披露入口</text>
+<text x="64" y="430" font-size="14" fill="#283f4b" font-weight="400">执行　取得年报及更正公告，登记版本和链接</text>
+<text x="64" y="455" font-size="14" fill="#283f4b" font-weight="400">输出　来源清单、原始文件、发布日期</text>
+<text x="64" y="480" font-size="14" fill="#283f4b" font-weight="400">验收　主体和报告期匹配；更正版本优先</text>
+<rect x="550" y="325" width="440" height="172" rx="8" fill="#ffffff" stroke="#a8c4c4"/>
+<text x="564" y="352" font-size="19" fill="#173e48" font-weight="700">03  检索经营线索</text>
+<text x="564" y="376" font-size="14" fill="#12726d" font-weight="700">检索工具＋模型</text>
+<text x="564" y="405" font-size="14" fill="#283f4b" font-weight="400">输入　研究卡、公司名称及产品关键词</text>
+<text x="564" y="430" font-size="14" fill="#283f4b" font-weight="400">执行　查公告、行业数据、新闻，追溯原始出处</text>
+<text x="564" y="455" font-size="14" fill="#283f4b" font-weight="400">输出　线索表：事件、发生时间、来源、候选解释</text>
+<text x="564" y="480" font-size="14" fill="#283f4b" font-weight="400">验收　区分报道日期与事件日期；转载归为同源</text>
+<rect x="50" y="535" width="440" height="172" rx="8" fill="#ffffff" stroke="#a8c4c4"/>
+<text x="64" y="562" font-size="19" fill="#173e48" font-weight="700">04  提取并统一财务口径</text>
+<text x="64" y="586" font-size="14" fill="#12726d" font-weight="700">模型定位＋人工核对</text>
+<text x="64" y="615" font-size="14" fill="#283f4b" font-weight="400">输入　年报合并利润表、附注及更正说明</text>
+<text x="64" y="640" font-size="14" fill="#283f4b" font-weight="400">执行　抄录两期营业收入，统一单位，核查重述</text>
+<text x="64" y="665" font-size="14" fill="#283f4b" font-weight="400">输出　数值表：期间、原值、单位、页码、调整说明</text>
+<text x="64" y="690" font-size="14" fill="#283f4b" font-weight="400">验收　逐项对回原表；两期口径可比</text>
+<rect x="550" y="535" width="440" height="172" rx="8" fill="#ffffff" stroke="#a8c4c4"/>
+<text x="564" y="562" font-size="19" fill="#173e48" font-weight="700">05  建立原因与证据对照表</text>
+<text x="564" y="586" font-size="14" fill="#12726d" font-weight="700">模型归纳＋人工核对</text>
+<text x="564" y="615" font-size="14" fill="#283f4b" font-weight="400">输入　经营线索、管理层讨论、分部披露</text>
+<text x="564" y="640" font-size="14" fill="#283f4b" font-weight="400">执行　按销量、售价、产品结构等候选因素整理材料</text>
+<text x="564" y="665" font-size="14" fill="#283f4b" font-weight="400">输出　证据表：候选解释、原文或数据、出处</text>
+<text x="564" y="690" font-size="14" fill="#283f4b" font-weight="400">验收　标明适用期间、业务范围和证据局限</text>
+<rect x="50" y="745" width="440" height="172" rx="8" fill="#ffffff" stroke="#a8c4c4"/>
+<text x="64" y="772" font-size="19" fill="#173e48" font-weight="700">06  计算变化并留存算式</text>
+<text x="64" y="796" font-size="14" fill="#12726d" font-weight="700">确定性代码</text>
+<text x="64" y="825" font-size="14" fill="#283f4b" font-weight="400">输入　同口径的本期与上期营收</text>
+<text x="64" y="850" font-size="14" fill="#283f4b" font-weight="400">执行　差额＝本期－上期；同比＝差额÷上期</text>
+<text x="64" y="875" font-size="14" fill="#283f4b" font-weight="400">输出　差额、同比、单位、精度及计算记录</text>
+<text x="64" y="900" font-size="14" fill="#283f4b" font-weight="400">验收　可复算；上期为零时标记同比不适用</text>
+<rect x="550" y="745" width="440" height="172" rx="8" fill="#ffffff" stroke="#a8c4c4"/>
+<text x="564" y="772" font-size="19" fill="#173e48" font-weight="700">07  检查解释是否成立</text>
+<text x="564" y="796" font-size="14" fill="#12726d" font-weight="700">模型比较＋人工判断</text>
+<text x="564" y="825" font-size="14" fill="#283f4b" font-weight="400">输入　证据表、分部数据或其他独立材料</text>
+<text x="564" y="850" font-size="14" fill="#283f4b" font-weight="400">执行　核对方向、期间和范围，查找相反证据</text>
+<text x="564" y="875" font-size="14" fill="#283f4b" font-weight="400">输出　逐条标注：有依据／仅公司解释／待核实</text>
+<text x="564" y="900" font-size="14" fill="#283f4b" font-weight="400">验收　区分事实、归因与推测；同源转载不算佐证</text>
+<rect x="300" y="975" width="440" height="172" rx="8" fill="#ffffff" stroke="#a8c4c4"/>
+<text x="314" y="1002" font-size="19" fill="#173e48" font-weight="700">08  合并结果，判断能否写入报告</text>
+<text x="314" y="1026" font-size="14" fill="#12726d" font-weight="700">代码校验＋人工裁决</text>
+<text x="314" y="1055" font-size="14" fill="#283f4b" font-weight="400">输入　数值表、计算记录、原因与证据对照表</text>
+<text x="314" y="1080" font-size="14" fill="#283f4b" font-weight="400">执行　复算数字，逐条核对结论和引文，处理冲突</text>
+<text x="314" y="1105" font-size="14" fill="#283f4b" font-weight="400">输出　已核实事实、可引用解释、待核实事项</text>
+<text x="314" y="1130" font-size="14" fill="#283f4b" font-weight="400">验收　核心数字可信；每条解释都有来源或明确标注局限</text>
+<rect x="300" y="1210" width="440" height="172" rx="8" fill="#ffffff" stroke="#a8c4c4"/>
+<text x="314" y="1237" font-size="19" fill="#173e48" font-weight="700">09  撰写研究简报</text>
+<text x="314" y="1261" font-size="14" fill="#12726d" font-weight="700">模型起草＋人工编辑</text>
+<text x="314" y="1290" font-size="14" fill="#283f4b" font-weight="400">输入　通过核验的结果、来源与局限清单</text>
+<text x="314" y="1315" font-size="14" fill="#283f4b" font-weight="400">执行　先回答变动多少，再说明有证据支持的原因</text>
+<text x="314" y="1340" font-size="14" fill="#283f4b" font-weight="400">输出　简报草稿：范围、结论、计算表、解释、来源</text>
+<text x="314" y="1365" font-size="14" fill="#283f4b" font-weight="400">验收　数字与核验表一致；引文能定位；推断措辞准确</text>
+<rect x="300" y="1420" width="440" height="172" rx="8" fill="#ffffff" stroke="#a8c4c4"/>
+<text x="314" y="1447" font-size="19" fill="#173e48" font-weight="700">10  复核并交付</text>
+<text x="314" y="1471" font-size="14" fill="#12726d" font-weight="700">人工签核＋代码复算</text>
+<text x="314" y="1500" font-size="14" fill="#283f4b" font-weight="400">输入　简报草稿、原始资料、证据表和计算记录</text>
+<text x="314" y="1525" font-size="14" fill="#283f4b" font-weight="400">执行　抽查引用，重算核心指标，检查遗漏与版本</text>
+<text x="314" y="1550" font-size="14" fill="#283f4b" font-weight="400">输出　最终报告、来源索引、计算底稿和待核实清单</text>
+<text x="314" y="1575" font-size="14" fill="#283f4b" font-weight="400">验收　读者可复算数字、追溯出处、识别尚未证实的解释</text>
+<rect x="60" y="980" width="200" height="148" rx="8" fill="#fff5e6" stroke="#dba677"/>
+<text x="69" y="1008" font-size="17" fill="#8a4317" font-weight="700">数字缺失或冲突</text>
+<text x="69" y="1038" font-size="12" fill="#68482f" font-weight="400">回到 04 核对页码、单位和版本。</text>
+<text x="69" y="1060" font-size="12" fill="#68482f" font-weight="400">必要时回到 02 补取公告。</text>
+<text x="69" y="1082" font-size="12" fill="#68482f" font-weight="400">核心数字仍缺失：停止计算，</text>
+<text x="69" y="1104" font-size="12" fill="#68482f" font-weight="400">在报告中说明缺口。</text>
+<rect x="780" y="980" width="200" height="148" rx="8" fill="#fff5e6" stroke="#dba677"/>
+<text x="789" y="1008" font-size="17" fill="#8a4317" font-weight="700">原因证据不足</text>
+<text x="789" y="1038" font-size="12" fill="#68482f" font-weight="400">回到 05 检查出处与范围。</text>
+<text x="789" y="1060" font-size="12" fill="#68482f" font-weight="400">必要时回到 03 补查独立来源。</text>
+<text x="789" y="1082" font-size="12" fill="#68482f" font-weight="400">仍无依据：标为待核实，</text>
+<text x="789" y="1104" font-size="12" fill="#68482f" font-weight="400">从确定性结论中移除。</text>
+<text x="535" y="1180" font-size="13" fill="#19706e" font-weight="400">核验通过，或已披露证据缺口</text></g></svg>
