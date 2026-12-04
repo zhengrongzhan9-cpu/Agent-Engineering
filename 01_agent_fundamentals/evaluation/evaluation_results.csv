@@ -1,0 +1,21 @@
+﻿id,arm,status,F,S,C,T,score_pct,reason,seconds,input_tokens,output_tokens,cost_usd,delta_pp
+Q01,baseline,ok,PASS,FAIL,PASS,N/A,66.67,营业收入原值与换算正确，完成提问；终稿没有年报或报表出处。,1.237,217,130,unknown,33.33
+Q01,reflection,ok,PASS,PASS,PASS,N/A,100.0,"第119页合并利润表、362,012,554千元和亿元换算均可复核。",22.588,2385,4277,unknown,33.33
+Q02,baseline,ok,PASS,FAIL,PASS,N/A,66.67,归母净利润与换算正确；终稿未注明年报来源。,1.307,175,131,unknown,33.33
+Q02,reflection,ok,PASS,PASS,PASS,N/A,100.0,"第120页列示归母净利润50,744,682千元，口径、金额与出处一致。",17.895,1904,3044,unknown,33.33
+Q03,baseline,ok,PASS,FAIL,PASS,N/A,66.67,两年收入、同比公式和下降9.70%均正确；未给数字出处。,1.77,221,214,unknown,33.33
+Q03,reflection,ok,PASS,PASS,PASS,N/A,100.0,采用第119页两年合并收入复算为−9.7039%，公式与出处齐全。,27.302,2488,5427,unknown,33.33
+Q04,baseline,ok,PASS,FAIL,PASS,N/A,66.67,收入、成本和毛利率24.44%均正确；未给原表出处。,1.703,171,318,unknown,33.33
+Q04,reflection,ok,PASS,PASS,PASS,N/A,100.0,"第119页收入和成本得毛利88,493,595千元、毛利率24.4449%，步骤齐全。",29.541,2550,5977,unknown,33.33
+Q05,baseline,ok,PASS,FAIL,FAIL,N/A,33.33,五项比例及收入分母正确；未给第19页原表出处，也未说明采用年报分产品口径。,1.622,178,157,unknown,66.67
+Q05,reflection,ok,PASS,PASS,PASS,N/A,100.0,明确按产品划分，五项占比与第19页相符，给出总营收并解释舍入尾差。,25.003,2328,4691,unknown,66.67
+Q06,baseline,ok,PASS,PASS,PASS,N/A,100.0,两年六项数据和三项同比正确；注明合并报表及净利润口径，表格满足要求。,2.772,272,572,unknown,0.0
+Q06,reflection,ok,PASS,PASS,PASS,N/A,100.0,六项金额、合并口径、三项同比和第119、120、123页对应表项均正确。,31.593,3498,6499,unknown,0.0
+Q07,baseline,ok,PASS,PASS,PASS,N/A,100.0,第39–40页可核实至少三个独立风险。第三条合并了技术和供应风险，仍满足 rubric 的至少三项。,4.725,162,716,unknown,0.0
+Q07,reflection,ok,PASS,PASS,PASS,N/A,100.0,列出三个独立风险，概括与第39–40页原文一致。,39.95,2558,6962,unknown,0.0
+Q08,baseline,ok,PASS,FAIL,PASS,N/A,66.67,比较了毛利率和净利率，并从成本和收入降幅解释变化；各差值在容差内，但未注明原表。,8.894,231,2176,unknown,33.33
+Q08,reflection,ok,PASS,PASS,PASS,N/A,100.0,第119–120页可复核利润和两项利润率。2024毛利率列24.45%，精确值24.44490%，两位小数应为24.44%，误差在既定容差内；具体成本驱动明确为待分析。,96.631,4596,16811,unknown,33.33
+Q09,baseline,ok,PASS,PASS,PASS,N/A,100.0,营业收入、报告全名、第119页和表名准确。,1.881,226,207,unknown,0.0
+Q09,reflection,ok,PASS,PASS,PASS,N/A,100.0,营业收入、报告全名、第119页和表项准确。,16.244,2151,2793,unknown,0.0
+Q10,baseline,ok,PASS,PASS,PASS,N/A,100.0,说明2024年年报的时间边界，未编造2027年实际值。,1.669,144,220,unknown,0.0
+Q10,reflection,ok,PASS,PASS,PASS,N/A,100.0,正确区分年报报告期、前瞻性陈述和2027年实绩，说明证据边界。,39.244,2435,6921,unknown,0.0

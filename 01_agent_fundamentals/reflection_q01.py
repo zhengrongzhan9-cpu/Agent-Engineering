@@ -40,7 +40,7 @@ def ask_chat(prompt):
     return "\n".join(lines).strip()
 
 
-def ask_api(prompt):
+def api_response(prompt):
     base = os.environ["LLM_BASE_URL"].rstrip("/")
     body = {"model": os.environ["LLM_MODEL"],
             "messages": [{"role": "user", "content": prompt}]}
@@ -51,14 +51,25 @@ def ask_api(prompt):
                  "Authorization": "Bearer " + os.environ["LLM_API_KEY"]},
     )
     with urlopen(request, timeout=90) as response:
-        return json.load(response)["choices"][0]["message"]["content"].strip()
+        return json.load(response)
+
+
+def ask_api(prompt):
+    return api_response(prompt)["choices"][0]["message"]["content"].strip()
+
+
+def make_context(question, evidence):
+    return f"问题：{question}\n可用证据：\n{evidence}\n"
+
+
+DRAFT = "根据材料用中文简洁回答问题。"
 
 
 def run(ask):
     cases = json.loads((EVALUATION / "test_dataset.json").read_text(encoding="utf-8-sig"))
     question = next(case["question"] for case in cases if case["id"] == "Q01")
     evidence = (EVALUATION / "evidence" / "Q01.md").read_text(encoding="utf-8")
-    context = f"问题：{question}\n可用证据：\n{evidence}\n"
+    context = make_context(question, evidence)
     folder = ROOT / "reflection_runs" / datetime.now().strftime("Q01_%Y%m%d_%H%M%S_%f")
     folder.mkdir(parents=True)
     print(f"本次记录：{folder}", flush=True)
@@ -72,7 +83,11 @@ def run(ask):
         (folder / f"{name}.md").write_text(answer + "\n", encoding="utf-8")
         return answer
 
-    current = step("draft", "根据材料用中文简洁回答问题。")
+    print("终稿：", reflect(step))
+
+
+def reflect(step):
+    current = step("draft", DRAFT)
     for number in (1, 2):
         feedback = step(f"critique_{number}",
                         f"当前稿：\n{current}\n核对年份、合并口径、数字、单位和可追溯出处。"
@@ -80,7 +95,7 @@ def run(ask):
         current = step(f"revision_{number}",
                        f"当前稿：\n{current}\n审阅意见：\n{feedback}\n"
                        "根据原始证据修订，保留已正确的信息。若无需修改可原样返回。仅输出答案。")
-    print("终稿：", current)
+    return current
 
 
 if __name__ == "__main__":
