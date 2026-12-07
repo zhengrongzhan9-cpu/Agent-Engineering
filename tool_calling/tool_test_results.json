@@ -1,0 +1,127 @@
+{
+    "test_mode": "offline",
+    "total_tests": 10,
+    "passed_tests": 10,
+    "failed_tests": 0,
+    "pass_rate": 1.0,
+    "results": [
+        {
+            "test": "Calculator multiplication",
+            "tool": "calculator",
+            "arguments": {
+                "a": 123,
+                "b": 456,
+                "operation": "multiply"
+            },
+            "expected": 56088,
+            "actual": 56088,
+            "passed": true
+        },
+        {
+            "test": "Division by zero",
+            "tool": "calculator",
+            "arguments": {
+                "a": 100,
+                "b": 0,
+                "operation": "divide"
+            },
+            "expected": "Error: Cannot divide by zero",
+            "actual": "Error: Cannot divide by zero",
+            "passed": true
+        },
+        {
+            "test": "Company lookup",
+            "tool": "company_lookup",
+            "arguments": {
+                "company_name": "NVIDIA"
+            },
+            "expected": {
+                "name": "NVIDIA",
+                "industry": "Semiconductors",
+                "ticker": "NVDA"
+            },
+            "actual": {
+                "name": "NVIDIA",
+                "industry": "Semiconductors",
+                "ticker": "NVDA"
+            },
+            "passed": true
+        },
+        {
+            "test": "Company not found",
+            "tool": "company_lookup",
+            "arguments": {
+                "company_name": "Unknown"
+            },
+            "expected": "Error: Company not found",
+            "actual": "Error: Company not found",
+            "passed": true
+        },
+        {
+            "test": "Invalid argument type",
+            "tool": "calculator",
+            "arguments": {
+                "a": "hello",
+                "b": 456,
+                "operation": "multiply"
+            },
+            "expected": "Error: Invalid arguments",
+            "actual": "Error: Invalid arguments: 'hello' is not of type 'number'",
+            "passed": true
+        },
+        {
+            "test": "Missing argument",
+            "tool": "calculator",
+            "arguments": {
+                "a": 123,
+                "operation": "multiply"
+            },
+            "expected": "Error: Invalid arguments",
+            "actual": "Error: Invalid arguments: 'b' is a required property",
+            "passed": true
+        },
+        {
+            "test": "Invalid operation",
+            "tool": "calculator",
+            "arguments": {
+                "a": 123,
+                "b": 456,
+                "operation": "power"
+            },
+            "expected": "Error: Invalid arguments",
+            "actual": "Error: Invalid arguments: 'power' is not one of ['add', 'subtract', 'multiply', 'divide']",
+            "passed": true
+        },
+        {
+            "test": "Unknown tool",
+            "tool": "unknown_tool",
+            "arguments": {},
+            "expected": "Error: Unknown tool",
+            "actual": "Error: Unknown tool",
+            "passed": true
+        },
+        {
+            "test": "Invalid JSON",
+            "tool": "calculator",
+            "arguments": "{\"a\": 123,}",
+            "expected": "Error: Invalid JSON",
+            "actual": "Error: Invalid JSON",
+            "passed": true
+        },
+        {
+            "test": "Simulated Agent Loop",
+            "expected": "Successful tool call and feedback",
+            "actual": {
+                "answer": "The answer is 56088.",
+                "tool_history": [
+                    {
+                        "tool": "calculator",
+                        "arguments": "{\"a\": 123, \"b\": 456, \"operation\": \"multiply\"}",
+                        "result": 56088
+                    }
+                ]
+            },
+            "passed": true
+        }
+    ]
+}
